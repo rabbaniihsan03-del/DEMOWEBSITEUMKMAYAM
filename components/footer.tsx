@@ -19,7 +19,7 @@ export function Footer() {
           {/* Order Buttons */}
           <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
             <a
-              href="https://wa.me/6281234567890"
+              href="https://wa.me/6281564795908"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg bg-green-600 px-6 py-3 text-base font-semibold text-white transition-all hover:bg-green-700 active:scale-95"
